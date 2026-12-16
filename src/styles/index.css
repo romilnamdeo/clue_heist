@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #111425;
+    --bg-secondary: #191D30;
+    --bg-card: #22263B;
+    --accent-primary: #FFD54A;
+    --accent-secondary: #8B5CF6;
+    --color-success: #22C55E;
+    --color-error: #F87171;
+    --text-primary: #F8FAFC;
+    --text-secondary: #A1A6BB;
+    --border-subtle: #34394F;
+  }
+
+  html {
+    background-color: #111425;
+    color: #F8FAFC;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: #111425;
+    color: #F8FAFC;
+    overflow-x: hidden;
+  }
+
+  /* Visible keyboard focus ring */
+  :focus-visible {
+    outline: 2px solid #FFD54A;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-score {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe area padding for mobile bottom nav */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* Subtle arcade keyframe animations */
+@keyframes pulse-gold {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 213, 74, 0.28);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(255, 213, 74, 0);
+  }
+}
+
+@keyframes shake-subtle {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 2.4s infinite;
+}
+
+.animate-shake {
+  animation: shake-subtle 0.35s ease-in-out;
+}
+
+/* Respect reduced motion globally */
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#111425"/>
+  <rect x="40" y="40" width="1120" height="550" rx="32" fill="#191D30" stroke="#34394F" stroke-width="2"/>
+  <circle cx="190" cy="240" r="64" stroke="#FFD54A" stroke-width="12"/>
+  <path d="M235 285L280 330" stroke="#FFD54A" stroke-width="14" stroke-linecap="round"/>
+  <text x="330" y="245" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="78" font-weight="800" letter-spacing="4">CLUE HEIST</text>
+  <text x="330" y="310" fill="#FFD54A" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="700">Know More. Risk More. Win More.</text>
+  <text x="120" y="430" fill="#A1A6BB" font-family="system-ui, -apple-system, sans-serif" font-size="28">4 progressive clues. 100 → 75 → 50 → 25 points. Every clue costs.</text>
+  <rect x="120" y="475" width="180" height="52" rx="14" fill="#22263B" stroke="#FFD54A" stroke-width="2"/>
+  <text x="210" y="509" text-anchor="middle" fill="#FFD54A" font-family="monospace" font-size="24" font-weight="700">100 PTS</text>
+  <rect x="320" y="475" width="180" height="52" rx="14" fill="#22263B" stroke="#34394F" stroke-width="2"/>
+  <text x="410" y="509" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="24" font-weight="700">75 PTS</text>
+  <rect x="520" y="475" width="180" height="52" rx="14" fill="#22263B" stroke="#34394F" stroke-width="2"/>
+  <text x="610" y="509" text-anchor="middle" fill="#A1A6BB" font-family="monospace" font-size="24" font-weight="700">50 PTS</text>
+  <rect x="720" y="475" width="180" height="52" rx="14" fill="#22263B" stroke="#34394F" stroke-width="2"/>
+  <text x="810" y="509" text-anchor="middle" fill="#A1A6BB" font-family="monospace" font-size="24" font-weight="700">25 PTS</text>
+</svg>

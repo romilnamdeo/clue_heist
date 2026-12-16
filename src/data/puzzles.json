@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "cricket-001",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "MS Dhoni",
+    "aliases": ["M S Dhoni", "Mahendra Singh Dhoni", "Dhoni", "MSD"],
+    "clues": [
+      "I made my international cricket debut in December 2004 against Bangladesh.",
+      "I am famously associated with the helicopter shot.",
+      "I captained India to the 2011 ODI World Cup victory in Mumbai.",
+      "I am popularly known as Captain Cool."
+    ],
+    "difficulty": "easy",
+    "fact": "MS Dhoni is the only captain to win all three major ICC white-ball trophies: the 2007 T20 World Cup, 2011 ODI World Cup, and 2013 Champions Trophy.",
+    "tags": ["cricket", "india", "captain", "wicketkeeper"],
+    "sources": ["https://en.wikipedia.org/wiki/MS_Dhoni"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-002",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "Sachin Tendulkar",
+    "aliases": ["Sachin", "Tendulkar", "Sachin Ramesh Tendulkar", "Master Blaster"],
+    "clues": [
+      "I made my Test debut in Karachi in November 1989 at age 16.",
+      "I became the first batter to score a double century in men's ODI cricket.",
+      "I scored 100 international centuries across Tests and ODIs.",
+      "I am known worldwide as the Master Blaster and God of Cricket."
+    ],
+    "difficulty": "easy",
+    "fact": "Sachin Tendulkar played 200 Test matches, retiring at his home ground Wankhede Stadium in November 2013.",
+    "tags": ["cricket", "india", "batter"],
+    "sources": ["https://en.wikipedia.org/wiki/Sachin_Tendulkar"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-003",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "Virat Kohli",
+    "aliases": ["Kohli", "Virat", "King Kohli"],
+    "clues": [
+      "I captained India to victory at the 2008 ICC Under-19 Cricket World Cup.",
+      "I wear jersey number 18 for both India and my IPL franchise.",
+      "I broke Sachin Tendulkar's record for the most ODI centuries during the 2023 World Cup.",
+      "I am a modern batting icon often called Chase Master or King Kohli."
+    ],
+    "difficulty": "easy",
+    "fact": "Virat Kohli has represented Royal Challengers Bengaluru in every season of the IPL since its inception in 2008.",
+    "tags": ["cricket", "india", "batter"],
+    "sources": ["https://en.wikipedia.org/wiki/Virat_Kohli"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-004",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "Shane Warne",
+    "aliases": ["Warne", "Warnie"],
+    "clues": [
+      "I made my Test debut against India at the Sydney Cricket Ground in 1992.",
+      "My first delivery in Ashes cricket in 1993 dismissed Mike Gatting and became known as the Ball of the Century.",
+      "I finished my Test career with 708 wickets for Australia.",
+      "I captained Rajasthan Royals to victory in the inaugural 2008 IPL season."
+    ],
+    "difficulty": "medium",
+    "fact": "Shane Warne was named one of the five Wisden Cricketers of the Century in 2000 despite never captaining Australia in a Test match.",
+    "tags": ["cricket", "australia", "spin"],
+    "sources": ["https://en.wikipedia.org/wiki/Shane_Warne"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-005",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "Muttiah Muralitharan",
+    "aliases": ["Muralitharan", "Murali"],
+    "clues": [
+      "I made my Test debut in 1992 at the R. Premadasa Stadium in Colombo.",
+      "I bowled off-spin with an unusual wrist-driven action that drew global scrutiny and cleared biomechanical testing.",
+      "I took my 800th and final Test wicket on the last ball of my Test career in 2010.",
+      "I hold the all-time record for the most wickets in both Test and ODI cricket for Sri Lanka."
+    ],
+    "difficulty": "medium",
+    "fact": "Muttiah Muralitharan took 800 Test wickets and 534 ODI wickets, holding both world records.",
+    "tags": ["cricket", "sri lanka", "spin"],
+    "sources": ["https://en.wikipedia.org/wiki/Muttiah_Muralitharan"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-006",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "Rohit Sharma",
+    "aliases": ["Rohit", "Hitman", "Rohit Gurunath Sharma"],
+    "clues": [
+      "I won the 2007 T20 World Cup as a young middle-order batter before becoming an opener in 2013.",
+      "I am the only player to score three double centuries in men's One Day Internationals.",
+      "I hold the record for the highest individual ODI score of 264 against Sri Lanka.",
+      "I captained Mumbai Indians to five IPL titles and am nicknamed The Hitman."
+    ],
+    "difficulty": "easy",
+    "fact": "Rohit Sharma scored five centuries in the 2019 ICC Cricket World Cup, the most by any batter in a single edition.",
+    "tags": ["cricket", "india", "captain"],
+    "sources": ["https://en.wikipedia.org/wiki/Rohit_Sharma"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-007",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "Jasprit Bumrah",
+    "aliases": ["Bumrah", "Boom Boom Bumrah"],
+    "clues": [
+      "I played domestic cricket for Gujarat before making my international debut in Australia in 2016.",
+      "My short run-up and hyperextended arm release make my yorkers exceptionally hard to pick.",
+      "I captained India in a Test match against England at Edgbaston in 2022 and scored 29 runs off a Stuart Broad over.",
+      "I am India's premier right-arm fast bowler, famous for my slingy action and lethal yorkers."
+    ],
+    "difficulty": "medium",
+    "fact": "Jasprit Bumrah was named Player of the Tournament when India won the 2024 ICC Men's T20 World Cup.",
+    "tags": ["cricket", "india", "fast-bowling"],
+    "sources": ["https://en.wikipedia.org/wiki/Jasprit_Bumrah"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-008",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "AB de Villiers",
+    "aliases": ["De Villiers", "ABD", "Abraham Benjamin de Villiers"],
+    "clues": [
+      "I excelled at hockey, rugby, and tennis in school before focusing on international cricket for South Africa.",
+      "I scored the fastest century in men's ODI history off just 31 balls against the West Indies in 2015.",
+      "I formed an iconic batting partnership with Virat Kohli at Royal Challengers Bangalore.",
+      "I am nicknamed Mr. 360 for my ability to hit shots all around the ground."
+    ],
+    "difficulty": "medium",
+    "fact": "AB de Villiers also holds the fastest 50 (16 balls) and fastest 150 (64 balls) in men's ODI cricket.",
+    "tags": ["cricket", "south africa", "batter"],
+    "sources": ["https://en.wikipedia.org/wiki/AB_de_Villiers"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-009",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "Kapil Dev",
+    "aliases": ["Kapil", "Haryana Hurricane"],
+    "clues": [
+      "I played 131 Test matches without ever being dropped for fitness reasons.",
+      "I scored an unbeaten 175 against Zimbabwe at Tunbridge Wells in 1983.",
+      "I took a famous running catch to dismiss Viv Richards in a World Cup final.",
+      "I captained India to its first-ever Cricket World Cup triumph in 1983."
+    ],
+    "difficulty": "medium",
+    "fact": "Kapil Dev was the first player in Test cricket history to achieve the double of 400 wickets and 5,000 runs.",
+    "tags": ["cricket", "india", "all-rounder"],
+    "sources": ["https://en.wikipedia.org/wiki/Kapil_Dev"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-010",
+    "category": "cricket",
+    "subcategory": "venues",
+    "answer": "Lord's",
+    "aliases": ["Lords", "Lords Cricket Ground", "Lord's Cricket Ground"],
+    "clues": [
+      "Founded in 1787 by Thomas Lord, I moved to my current St John's Wood site in 1814.",
+      "My pitch famously features a noticeable slope of around 2.5 metres from north-west to south-east.",
+      "My iconic Pavilion includes the Long Room and Honours Boards for centuries and five-wicket hauls.",
+      "I am a London stadium widely called the Home of Cricket."
+    ],
+    "difficulty": "hard",
+    "fact": "Lord's has hosted more Men's Cricket World Cup finals (1975, 1979, 1983, 1999, 2019) than any other venue.",
+    "tags": ["cricket", "england", "stadium"],
+    "sources": ["https://en.wikipedia.org/wiki/Lord%27s"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-011",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "Yuvraj Singh",
+    "aliases": ["Yuvraj", "Yuvi"],
+    "clues": [
+      "I won the Player of the Series award in the 2000 Under-19 Cricket World Cup.",
+      "I hit six sixes in a single Stuart Broad over during the 2007 T20 World Cup.",
+      "I scored 362 runs and took 15 wickets to be named Player of the Tournament in the 2011 ODI World Cup.",
+      "I am a flamboyant Indian left-handed all-rounder who wears jersey number 12."
+    ],
+    "difficulty": "medium",
+    "fact": "Yuvraj Singh's 12-ball half-century against England in 2007 stood as the fastest men's T20I fifty for 16 years.",
+    "tags": ["cricket", "india", "all-rounder"],
+    "sources": ["https://en.wikipedia.org/wiki/Yuvraj_Singh"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-001",
+    "category": "football",
+    "subcategory": "players",
+    "answer": "Lionel Messi",
+    "aliases": ["Messi", "Leo Messi", "Lionel Andres Messi"],
+    "clues": [
+      "I moved from Rosario, Argentina to Spain at age 13 to join La Masia.",
+      "I scored 91 goals in a single calendar year in 2012.",
+      "I captained Argentina to victory in the 2022 FIFA World Cup in Qatar.",
+      "I have won a record eight Ballon d'Or awards and wore number 10 for Barcelona."
+    ],
+    "difficulty": "easy",
+    "fact": "Lionel Messi won his first senior international trophy at the 2021 Copa América before lifting the World Cup in 2022.",
+    "tags": ["football", "argentina", "barcelona"],
+    "sources": ["https://en.wikipedia.org/wiki/Lionel_Messi"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-002",
+    "category": "football",
+    "subcategory": "players",
+    "answer": "Cristiano Ronaldo",
+    "aliases": ["Ronaldo", "CR7", "Cristiano"],
+    "clues": [
+      "I began my senior career at Sporting CP in Lisbon before moving to England in 2003.",
+      "I won my first Ballon d'Or in 2008 while playing at Old Trafford.",
+      "I am Real Madrid's all-time leading goalscorer with 450 goals.",
+      "I am a Portuguese forward famous for the 'Siuuu' celebration and CR7 brand."
+    ],
+    "difficulty": "easy",
+    "fact": "Cristiano Ronaldo won five UEFA Champions League titles, four with Real Madrid and one with Manchester United.",
+    "tags": ["football", "portugal", "real-madrid"],
+    "sources": ["https://en.wikipedia.org/wiki/Cristiano_Ronaldo"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-003",
+    "category": "football",
+    "subcategory": "clubs",
+    "answer": "Real Madrid",
+    "aliases": ["Real Madrid CF", "Madrid", "Los Blancos"],
+    "clues": [
+      "Founded in 1902, I have never been relegated from Spain's top division.",
+      "My home ground is named after former club president Santiago Bernabéu.",
+      "I won the first five editions of the European Cup between 1956 and 1960.",
+      "I am a Spanish club nicknamed Los Blancos with more UEFA Champions League titles than any other team."
+    ],
+    "difficulty": "easy",
+    "fact": "Real Madrid was awarded the FIFA Club of the 20th Century title in December 2000.",
+    "tags": ["football", "spain", "club"],
+    "sources": ["https://en.wikipedia.org/wiki/Real_Madrid_CF"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-004",
+    "category": "football",
+    "subcategory": "players",
+    "answer": "Pele",
+    "aliases": ["Pelé", "Edson Arantes do Nascimento"],
+    "clues": [
+      "I scored twice in the 1958 World Cup final in Sweden as a 17-year-old.",
+      "I spent most of my club career playing for Santos FC in Brazil.",
+      "I wore the number 10 shirt and led Brazil's iconic 1970 World Cup-winning team.",
+      "I am the only footballer in history to win three FIFA World Cups."
+    ],
+    "difficulty": "easy",
+    "fact": "Pelé was nicknamed O Rei (The King) and helped popularize the phrase 'The Beautiful Game'.",
+    "tags": ["football", "brazil", "legend"],
+    "sources": ["https://en.wikipedia.org/wiki/Pel%C3%A9"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-005",
+    "category": "football",
+    "subcategory": "players",
+    "answer": "Zinedine Zidane",
+    "aliases": ["Zidane", "Zizou"],
+    "clues": [
+      "Born in Marseille to Algerian parents, I began my career at AS Cannes.",
+      "I scored a famous left-footed volley in the 2002 Champions League final at Hampden Park.",
+      "I scored two headers in the 1998 World Cup final for France before being sent off in the 2006 final.",
+      "I am a French football legend nicknamed Zizou who later won three consecutive Champions Leagues as Real Madrid manager."
+    ],
+    "difficulty": "medium",
+    "fact": "Zinedine Zidane won the 1998 Ballon d'Or after leading France to its first FIFA World Cup title.",
+    "tags": ["football", "france", "midfielder"],
+    "sources": ["https://en.wikipedia.org/wiki/Zinedine_Zidane"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-006",
+    "category": "football",
+    "subcategory": "players",
+    "answer": "Kylian Mbappe",
+    "aliases": ["Mbappe", "Mbappé", "Kylian Mbappé"],
+    "clues": [
+      "I made my senior debut for AS Monaco in 2015, breaking Thierry Henry's youngest-player record.",
+      "I became the second teenager after Pelé to score in a FIFA World Cup final in 2018.",
+      "I scored a hat-trick in the 2022 World Cup final in Qatar.",
+      "I am a rapid French forward who starred for Paris Saint-Germain before joining Real Madrid."
+    ],
+    "difficulty": "easy",
+    "fact": "Kylian Mbappé won the Golden Boot at the 2022 FIFA World Cup with 8 goals.",
+    "tags": ["football", "france", "forward"],
+    "sources": ["https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-007",
+    "category": "football",
+    "subcategory": "clubs",
+    "answer": "Manchester United",
+    "aliases": ["Man United", "Man Utd", "MUFC", "Red Devils"],
+    "clues": [
+      "Originally founded as Newton Heath LYR Football Club in 1878.",
+      "I became the first English club to win the European Cup in 1968 under Sir Matt Busby.",
+      "Under Sir Alex Ferguson, I won a historic continental Treble in 1999.",
+      "I play at Old Trafford and am nicknamed the Red Devils."
+    ],
+    "difficulty": "easy",
+    "fact": "Manchester United's 1999 Champions League final comeback against Bayern Munich saw two goals scored in stoppage time.",
+    "tags": ["football", "england", "premier-league"],
+    "sources": ["https://en.wikipedia.org/wiki/Manchester_United_F.C."],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-008",
+    "category": "football",
+    "subcategory": "players",
+    "answer": "Diego Maradona",
+    "aliases": ["Maradona", "Diego Armando Maradona"],
+    "clues": [
+      "I made my professional debut for Argentinos Juniors ten days before my 16th birthday.",
+      "I led Italian club Napoli to their first-ever Serie A title in 1987.",
+      "In a single 1986 World Cup quarter-final, I scored both the 'Hand of God' goal and the 'Goal of the Century'.",
+      "I am an Argentine football icon who wore number 10 and lifted the 1986 World Cup."
+    ],
+    "difficulty": "medium",
+    "fact": "Napoli renamed their home stadium the Stadio Diego Armando Maradona in December 2020.",
+    "tags": ["football", "argentina", "legend"],
+    "sources": ["https://en.wikipedia.org/wiki/Diego_Maradona"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-009",
+    "category": "football",
+    "subcategory": "players",
+    "answer": "Sunil Chhetri",
+    "aliases": ["Chhetri", "Captain Fantastic"],
+    "clues": [
+      "I began my professional club career with Mohun Bagan in 2002.",
+      "I won the AIFF Player of the Year award a record seven times.",
+      "I scored 94 international goals in 151 appearances before retiring from international football in 2024.",
+      "I am India's long-serving football captain and all-time leading international goalscorer."
+    ],
+    "difficulty": "medium",
+    "fact": "Sunil Chhetri retired from international football in June 2024 after a World Cup qualifier against Kuwait in Kolkata.",
+    "tags": ["football", "india", "captain"],
+    "sources": ["https://en.wikipedia.org/wiki/Sunil_Chhetri"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-010",
+    "category": "football",
+    "subcategory": "players",
+    "answer": "Luka Modric",
+    "aliases": ["Modric", "Modrić", "Luka Modrić"],
+    "clues": [
+      "I spent my childhood as a refugee during the Croatian War of Independence before joining Dinamo Zagreb.",
+      "I moved to England in 2008 to play for Tottenham Hotspur.",
+      "In 2018, I broke a decade-long Messi-Ronaldo duopoly to win the Ballon d'Or.",
+      "I am the midfield maestro who captained Croatia to the 2018 World Cup final and starred for Real Madrid."
+    ],
+    "difficulty": "medium",
+    "fact": "Luka Modrić won the Golden Ball as the best player of the 2018 FIFA World Cup.",
+    "tags": ["football", "croatia", "midfielder"],
+    "sources": ["https://en.wikipedia.org/wiki/Luka_Modri%C4%87"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "football-011",
+    "category": "football",
+    "subcategory": "competitions",
+    "answer": "UEFA Champions League",
+    "aliases": ["Champions League", "UCL"],
+    "clues": [
+      "First launched in 1955 as the European Champion Clubs' Cup.",
+      "My iconic anthem was adapted by Tony Britten from George Frideric Handel's 'Zadok the Priest'.",
+      "My trophy is nicknamed 'Big Ears' because of its large handles.",
+      "I am Europe's premier annual club football tournament featuring the starball logo."
+    ],
+    "difficulty": "hard",
+    "fact": "The UEFA Champions League switched from a group stage to a 36-team league phase starting in the 2024-25 season.",
+    "tags": ["football", "europe", "tournament"],
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Champions_League"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-001",
+    "category": "bollywood",
+    "subcategory": "movies",
+    "answer": "3 Idiots",
+    "aliases": ["Three Idiots"],
+    "clues": [
+      "Released in 2009, I was directed by Rajkumar Hirani and loosely adapted from a Chetan Bhagat novel.",
+      "My final scene was filmed at Pangong Tso Lake in Ladakh.",
+      "My characters include Rancho, Farhan, Raju, and a strict college director nicknamed Virus.",
+      "I am a comedy-drama famous for the catchphrase 'All Izz Well'."
+    ],
+    "difficulty": "easy",
+    "fact": "3 Idiots became the first Indian film to cross ₹200 crore at the domestic box office.",
+    "tags": ["bollywood", "movie", "comedy"],
+    "sources": ["https://en.wikipedia.org/wiki/3_Idiots"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-002",
+    "category": "bollywood",
+    "subcategory": "movies",
+    "answer": "Sholay",
+    "aliases": ["Sholay 1975"],
+    "clues": [
+      "Released on 15 August 1975, I was written by Salim-Javed and shot in Ramanagara near Bengaluru.",
+      "My villain, Gabbar Singh, was played by Amjad Khan.",
+      "Amitabh Bachchan and Dharmendra play two outlaws named Jai and Veeru.",
+      "I am a legendary Bollywood action-adventure famous for 'Kitne aadmi the?'."
+    ],
+    "difficulty": "easy",
+    "fact": "Sholay ran continuously at Mumbai's Minerva theatre for over five years after its release.",
+    "tags": ["bollywood", "classic", "movie"],
+    "sources": ["https://en.wikipedia.org/wiki/Sholay"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-003",
+    "category": "bollywood",
+    "subcategory": "actors",
+    "answer": "Shah Rukh Khan",
+    "aliases": ["SRK", "Shahrukh Khan", "King Khan"],
+    "clues": [
+      "I began my acting career on television in serials like Fauji and Circus in the late 1980s.",
+      "I made my Hindi film debut in Deewana in 1992.",
+      "My signature pose involves stretching both arms wide open.",
+      "I am nicknamed King Khan and the Baadshah of Bollywood."
+    ],
+    "difficulty": "easy",
+    "fact": "Shah Rukh Khan has won a joint-record eight Filmfare Awards for Best Actor.",
+    "tags": ["bollywood", "actor", "star"],
+    "sources": ["https://en.wikipedia.org/wiki/Shah_Rukh_Khan"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-004",
+    "category": "bollywood",
+    "subcategory": "movies",
+    "answer": "Dilwale Dulhania Le Jayenge",
+    "aliases": ["DDLJ"],
+    "clues": [
+      "Released in 1995, I marked Aditya Chopra's directorial debut.",
+      "My story begins with two young Indians meeting during a Eurail trip across Europe.",
+      "A yellow mustard field in Punjab and a moving train climax are among my most iconic scenes.",
+      "I am known by the initials DDLJ and famous for 'Ja Simran, jee le apni zindagi'."
+    ],
+    "difficulty": "easy",
+    "fact": "Dilwale Dulhania Le Jayenge holds the record as the longest-running film in the history of Indian cinema at Mumbai's Maratha Mandir.",
+    "tags": ["bollywood", "romance", "classic"],
+    "sources": ["https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-005",
+    "category": "bollywood",
+    "subcategory": "actors",
+    "answer": "Amitabh Bachchan",
+    "aliases": ["Big B", "Amitabh", "Bachchan"],
+    "clues": [
+      "Before becoming an actor, I worked as a freight broker in Kolkata and narrated Mrinal Sen's Bhuvan Shome.",
+      "My 1973 film Zanjeer established my 'Angry Young Man' screen persona.",
+      "I have hosted the Hindi television quiz show Kaun Banega Crorepati since 2000.",
+      "I am a legendary Indian actor affectionately called Big B and Shahenshah."
+    ],
+    "difficulty": "easy",
+    "fact": "Amitabh Bachchan made his film debut in Saat Hindustani in 1969.",
+    "tags": ["bollywood", "actor", "legend"],
+    "sources": ["https://en.wikipedia.org/wiki/Amitabh_Bachchan"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-006",
+    "category": "bollywood",
+    "subcategory": "movies",
+    "answer": "Lagaan",
+    "aliases": ["Lagaan Once Upon a Time in India"],
+    "clues": [
+      "Released in 2001 and directed by Ashutosh Gowariker, my story is set in 1893 during the British Raj.",
+      "My soundtrack was composed by A. R. Rahman with lyrics by Javed Akhtar.",
+      "I was nominated for the Academy Award for Best Foreign Language Film.",
+      "Villagers led by Bhuvan challenge British officers to a game of cricket to cancel a triple tax."
+    ],
+    "difficulty": "medium",
+    "fact": "Lagaan was the third Indian film to be nominated for the Academy Award for Best Foreign Language Film, after Mother India and Salaam Bombay!.",
+    "tags": ["bollywood", "cricket", "oscar-nominee"],
+    "sources": ["https://en.wikipedia.org/wiki/Lagaan"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-007",
+    "category": "bollywood",
+    "subcategory": "movies",
+    "answer": "Dangal",
+    "aliases": ["Dangal 2016"],
+    "clues": [
+      "Directed by Nitesh Tiwari, I was released in December 2016.",
+      "I am based on the real-life Phogat family from Haryana.",
+      "Aamir Khan gained and lost significant weight to portray Mahavir Singh Phogat across ages.",
+      "I am a blockbuster sports drama about training daughters Geeta and Babita in wrestling."
+    ],
+    "difficulty": "easy",
+    "fact": "Dangal became the highest-grossing Indian film worldwide, aided by a massive theatrical run in China.",
+    "tags": ["bollywood", "sports", "biopic"],
+    "sources": ["https://en.wikipedia.org/wiki/Dangal_(2016_film)"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-008",
+    "category": "bollywood",
+    "subcategory": "musicians",
+    "answer": "A R Rahman",
+    "aliases": ["AR Rahman", "A.R. Rahman", "Allah Rakha Rahman", "Rahman"],
+    "clues": [
+      "I began my career composing advertising jingles before scoring Mani Ratnam's Roja in 1992.",
+      "I won two Academy Awards for my work on Slumdog Millionaire.",
+      "My compositions include 'Vande Mataram' and the soundtrack to Rockstar.",
+      "I am an Oscar-winning Indian composer nicknamed the Mozart of Madras."
+    ],
+    "difficulty": "medium",
+    "fact": "A. R. Rahman has won six National Film Awards in India in addition to two Oscars and two Grammys.",
+    "tags": ["bollywood", "music", "composer"],
+    "sources": ["https://en.wikipedia.org/wiki/A._R._Rahman"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-009",
+    "category": "bollywood",
+    "subcategory": "movies",
+    "answer": "Zindagi Na Milegi Dobara",
+    "aliases": ["ZNMD"],
+    "clues": [
+      "Released in 2011, I was directed by Zoya Akhtar and co-written with Reema Kagti.",
+      "My three protagonists undertake deep-sea diving, skydiving, and the La Tomatina festival.",
+      "Farhan Akhtar's character recites poetry written by Javed Akhtar throughout the road trip.",
+      "I am a beloved bachelor road-trip film set in Spain starring Hrithik Roshan, Farhan Akhtar, and Abhay Deol."
+    ],
+    "difficulty": "medium",
+    "fact": "Zindagi Na Milegi Dobara sparked a noticeable surge in Indian tourism to Spain after its release.",
+    "tags": ["bollywood", "road-trip", "drama"],
+    "sources": ["https://en.wikipedia.org/wiki/Zindagi_Na_Milegi_Dobara"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-010",
+    "category": "bollywood",
+    "subcategory": "movies",
+    "answer": "Hera Pheri",
+    "aliases": ["Hera Pheri 2000"],
+    "clues": [
+      "Directed by Priyadarshan, I am a 2000 remake of the Malayalam film Ramji Rao Speaking.",
+      "A misprinted phone number in a directory triggers a kidnapping ransom mix-up.",
+      "Paresh Rawal plays a quirky landlord named Baburao Ganpatrao Apte.",
+      "I am an iconic comedy starring Akshay Kumar, Suniel Shetty, and Paresh Rawal."
+    ],
+    "difficulty": "medium",
+    "fact": "Baburao's 'Utha le re baba' and 'Ye Baburao ka style hai' remain among the most referenced memes in Indian pop culture.",
+    "tags": ["bollywood", "comedy", "cult"],
+    "sources": ["https://en.wikipedia.org/wiki/Hera_Pheri_(2000_film)"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "bollywood-011",
+    "category": "bollywood",
+    "subcategory": "actors",
+    "answer": "Irrfan Khan",
+    "aliases": ["Irrfan", "Sahabzade Irfan Ali Khan"],
+    "clues": [
+      "I trained at the National School of Drama in New Delhi before appearing in Salaam Bombay!.",
+      "I starred in acclaimed international films including The Namesake, Life of Pi, and Jurassic World.",
+      "I won the National Film Award for Best Actor for playing athlete-turned-rebel Paan Singh Tomar.",
+      "I am a celebrated Indian actor known for Maqbool, Piku, The Lunchbox, and Hindi Medium."
+    ],
+    "difficulty": "hard",
+    "fact": "Irrfan Khan was awarded the Padma Shri by the Government of India in 2011 for his contribution to cinema.",
+    "tags": ["bollywood", "actor", "international"],
+    "sources": ["https://en.wikipedia.org/wiki/Irrfan_Khan"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-001",
+    "category": "general-knowledge",
+    "subcategory": "landmarks",
+    "answer": "Eiffel Tower",
+    "aliases": ["Tour Eiffel"],
+    "clues": [
+      "Constructed as the entrance arch for the 1889 Exposition Universelle.",
+      "My wrought-iron lattice structure is repainted roughly every seven years to prevent rust.",
+      "I stand 330 metres tall on the Champ de Mars beside the Seine River.",
+      "I am the world-famous iron landmark at the heart of Paris."
+    ],
+    "difficulty": "easy",
+    "fact": "Due to thermal expansion of its iron frame, the Eiffel Tower can grow up to 15 centimetres taller during hot summer days.",
+    "tags": ["landmark", "france", "paris"],
+    "sources": ["https://en.wikipedia.org/wiki/Eiffel_Tower"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-002",
+    "category": "general-knowledge",
+    "subcategory": "landmarks",
+    "answer": "Taj Mahal",
+    "aliases": ["The Taj Mahal"],
+    "clues": [
+      "Construction began in 1632 under the supervision of chief architect Ustad Ahmad Lahori.",
+      "I am built primarily of translucent white Makrana marble inlaid with semi-precious stones.",
+      "I stand on the right bank of the Yamuna River in Agra.",
+      "I am an ivory-white mausoleum commissioned by Mughal emperor Shah Jahan."
+    ],
+    "difficulty": "easy",
+    "fact": "The Taj Mahal's four corner minarets were built with a slight outward tilt so that in an earthquake they would fall away from the main tomb.",
+    "tags": ["landmark", "india", "unesco"],
+    "sources": ["https://en.wikipedia.org/wiki/Taj_Mahal"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-003",
+    "category": "general-knowledge",
+    "subcategory": "science",
+    "answer": "Albert Einstein",
+    "aliases": ["Einstein"],
+    "clues": [
+      "Born in Ulm in 1879, I worked at the Swiss Patent Office in Bern early in my career.",
+      "My 1905 'Annus Mirabilis' papers reshaped physics across four foundational topics.",
+      "I won the 1921 Nobel Prize in Physics for explaining the photoelectric effect.",
+      "I formulated the theory of relativity and the famous equation E = mc²."
+    ],
+    "difficulty": "easy",
+    "fact": "Albert Einstein won his Nobel Prize for the photoelectric effect rather than for his theory of relativity.",
+    "tags": ["science", "physics", "nobel"],
+    "sources": ["https://en.wikipedia.org/wiki/Albert_Einstein"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-004",
+    "category": "general-knowledge",
+    "subcategory": "science",
+    "answer": "Marie Curie",
+    "aliases": ["Madame Curie", "Maria Sklodowska"],
+    "clues": [
+      "Born Maria Skłodowska in Warsaw, I moved to Paris to study at the Sorbonne.",
+      "I coined the term 'radioactivity' and discovered the elements polonium and radium.",
+      "I am the only person in history to win Nobel Prizes in two different scientific fields: Physics and Chemistry.",
+      "I pioneered early X-ray units during World War I and am the first woman to win a Nobel Prize."
+    ],
+    "difficulty": "medium",
+    "fact": "Marie Curie's daughter Irène Joliot-Curie also won the Nobel Prize in Chemistry in 1935.",
+    "tags": ["science", "chemistry", "physics"],
+    "sources": ["https://en.wikipedia.org/wiki/Marie_Curie"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-005",
+    "category": "general-knowledge",
+    "subcategory": "space",
+    "answer": "Chandrayaan 3",
+    "aliases": ["Chandrayaan-3", "Chandrayaan III"],
+    "clues": [
+      "Launched by ISRO on 14 July 2023 aboard an LVM3 rocket from Sriharikota.",
+      "My lander and rover were named Vikram and Pragyan.",
+      "On 23 August 2023, I achieved a soft lunar touchdown at Statio Shiv Shakti.",
+      "I made India the first country to land a spacecraft near the lunar south pole."
+    ],
+    "difficulty": "easy",
+    "fact": "India declared August 23 as National Space Day to commemorate Chandrayaan-3's historic lunar landing.",
+    "tags": ["space", "india", "isro"],
+    "sources": ["https://en.wikipedia.org/wiki/Chandrayaan-3"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-006",
+    "category": "general-knowledge",
+    "subcategory": "geography",
+    "answer": "Amazon River",
+    "aliases": ["Amazon", "The Amazon", "Rio Amazonas"],
+    "clues": [
+      "My drainage basin spans roughly 40 percent of the South American continent.",
+      "I empty into the Atlantic Ocean in northern Brazil, carrying about one-fifth of all river water entering the oceans.",
+      "No bridges cross my main channel anywhere along my length.",
+      "I am the largest river in the world by water discharge, flowing through the world's largest rainforest."
+    ],
+    "difficulty": "medium",
+    "fact": "During the wet season, the Amazon River can widen to more than 40 kilometres in some stretches.",
+    "tags": ["geography", "nature", "south-america"],
+    "sources": ["https://en.wikipedia.org/wiki/Amazon_River"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-007",
+    "category": "general-knowledge",
+    "subcategory": "history",
+    "answer": "Apollo 11",
+    "aliases": ["Apollo Eleven"],
+    "clues": [
+      "Launched on a Saturn V rocket from Kennedy Space Center on 16 July 1969.",
+      "Michael Collins remained in lunar orbit aboard the command module Columbia.",
+      "My lunar module Eagle touched down at Tranquility Base on 20 July 1969.",
+      "I was the spaceflight that first landed humans, Neil Armstrong and Buzz Aldrin, on the Moon."
+    ],
+    "difficulty": "easy",
+    "fact": "Neil Armstrong's first words on the lunar surface were broadcast live to an estimated 650 million television viewers.",
+    "tags": ["space", "history", "nasa"],
+    "sources": ["https://en.wikipedia.org/wiki/Apollo_11"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-008",
+    "category": "general-knowledge",
+    "subcategory": "landmarks",
+    "answer": "Machu Picchu",
+    "aliases": ["Machu Pichu"],
+    "clues": [
+      "Built in the 15th century on a mountain ridge 2,430 metres above sea level.",
+      "My dry-stone walls fit together so precisely that not even a knife blade fits between many blocks.",
+      "American historian Hiram Bingham brought me to wide international attention in 1911.",
+      "I am a famous 15th-century Inca citadel in the Andes Mountains of Peru."
+    ],
+    "difficulty": "medium",
+    "fact": "Machu Picchu is oriented to align with key astronomical events such as the June and December solstices.",
+    "tags": ["landmark", "peru", "history"],
+    "sources": ["https://en.wikipedia.org/wiki/Machu_Picchu"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-009",
+    "category": "general-knowledge",
+    "subcategory": "science",
+    "answer": "DNA",
+    "aliases": ["Deoxyribonucleic Acid"],
+    "clues": [
+      "First isolated in 1869 by Swiss physician Friedrich Miescher under the name 'nuclein'.",
+      "Rosalind Franklin's Photo 51 X-ray diffraction image was crucial to revealing my structure.",
+      "In 1953, James Watson and Francis Crick proposed my double-helix model.",
+      "I am the molecule carrying genetic instructions using four bases: A, T, C, and G."
+    ],
+    "difficulty": "medium",
+    "fact": "If uncoiled, the DNA inside a single human cell measures roughly two metres in length.",
+    "tags": ["science", "biology", "genetics"],
+    "sources": ["https://en.wikipedia.org/wiki/DNA"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-010",
+    "category": "general-knowledge",
+    "subcategory": "computing",
+    "answer": "Alan Turing",
+    "aliases": ["Turing"],
+    "clues": [
+      "In 1936, I published a landmark paper introducing an abstract mathematical computing machine.",
+      "During World War II, I worked at Bletchley Park helping break German Enigma ciphers.",
+      "I proposed a famous 1950 imitation test to evaluate whether a machine can exhibit intelligent behavior.",
+      "I am a British mathematician widely considered the father of theoretical computer science."
+    ],
+    "difficulty": "hard",
+    "fact": "The ACM Turing Award, often called the 'Nobel Prize of Computing', is named in Alan Turing's honor.",
+    "tags": ["computing", "history", "math"],
+    "sources": ["https://en.wikipedia.org/wiki/Alan_Turing"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "gk-011",
+    "category": "general-knowledge",
+    "subcategory": "geography",
+    "answer": "Mount Everest",
+    "aliases": ["Everest", "Sagarmatha", "Chomolungma"],
+    "clues": [
+      "Called Sagarmatha in Nepali and Chomolungma in Tibetan.",
+      "Survey XV in the 1850s established my status as the highest peak above sea level.",
+      "Edmund Hillary and Tenzing Norgay made the first confirmed summit in May 1953.",
+      "I am Earth's highest mountain above sea level, standing 8,848.86 metres in the Himalayas."
+    ],
+    "difficulty": "easy",
+    "fact": "Mount Everest continues to rise by a few millimetres each year due to the collision of the Indian and Eurasian tectonic plates.",
+    "tags": ["geography", "mountains", "himalayas"],
+    "sources": ["https://en.wikipedia.org/wiki/Mount_Everest"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-001",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "Nike",
+    "aliases": ["Nike Inc"],
+    "clues": [
+      "Founded in 1964 as Blue Ribbon Sports by Bill Bowerman and Phil Knight.",
+      "My iconic logo was designed in 1971 by graphic design student Carolyn Davidson for $35.",
+      "Named after the Greek goddess of victory, my early Waffle Trainer soles were inspired by a waffle iron.",
+      "I am a global sportswear giant known for the Swoosh logo and the slogan 'Just Do It'."
+    ],
+    "difficulty": "easy",
+    "fact": "Nike's 'Just Do It' slogan was introduced in 1988 and helped transform the company into a global cultural brand.",
+    "tags": ["brand", "sports", "apparel"],
+    "sources": ["https://en.wikipedia.org/wiki/Nike,_Inc."],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-002",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "Nintendo",
+    "aliases": ["Nintendo Co Ltd"],
+    "clues": [
+      "Founded in Kyoto in 1889 by Fusajiro Yamauchi as a handmade hanafuda playing-card company.",
+      "In the 1980s, I helped revive the home video game market with the NES and Game Boy.",
+      "My hit consoles include the Wii, DS, and Switch.",
+      "I am the Japanese gaming giant behind Mario, Zelda, and Donkey Kong."
+    ],
+    "difficulty": "medium",
+    "fact": "Nintendo operated for nearly a century as a playing-card and toy company before releasing its first home video game console.",
+    "tags": ["gaming", "japan", "brand"],
+    "sources": ["https://en.wikipedia.org/wiki/Nintendo"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-003",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "Spotify",
+    "aliases": ["Spotify AB"],
+    "clues": [
+      "Founded in Stockholm, Sweden in 2006 by Daniel Ek and Martin Lorentzon.",
+      "I launched publicly in October 2008 as an alternative to music piracy.",
+      "Every December, my users share their personalized 'Wrapped' listening summaries.",
+      "I am the green-and-black audio streaming platform for music and podcasts."
+    ],
+    "difficulty": "easy",
+    "fact": "The name 'Spotify' was coined after Daniel Ek and Martin Lorentzon misheard each other while brainstorming names.",
+    "tags": ["tech", "music", "brand"],
+    "sources": ["https://en.wikipedia.org/wiki/Spotify"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-004",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "Lego",
+    "aliases": ["The Lego Group", "LEGO"],
+    "clues": [
+      "Founded in 1932 in Billund, Denmark by carpenter Ole Kirk Christiansen.",
+      "My name comes from the Danish phrase 'leg godt', meaning 'play well'.",
+      "My modern interlocking stud-and-tube plastic brick design was patented in 1958.",
+      "I am the world-famous colorful interlocking toy brick brand."
+    ],
+    "difficulty": "easy",
+    "fact": "Bricks manufactured today still interlock cleanly with Lego bricks produced in 1958.",
+    "tags": ["toys", "denmark", "brand"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Lego_Group"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-005",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "Amul",
+    "aliases": ["Amul India", "GCMMF"],
+    "clues": [
+      "Formed in 1946 in Anand, Gujarat as a dairy cooperative movement led by Tribhuvandas Patel and Verghese Kurien.",
+      "My name is derived from the Sanskrit word 'Amulya', meaning priceless.",
+      "My polka-dotted cartoon mascot has appeared on topical billboards across India since 1966.",
+      "I am India's iconic dairy brand famous for 'The Taste of India' and yellow butter."
+    ],
+    "difficulty": "easy",
+    "fact": "The Amul Girl billboard campaign is one of the longest-running continuous ad campaigns in the world.",
+    "tags": ["brand", "india", "dairy"],
+    "sources": ["https://en.wikipedia.org/wiki/Amul"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-006",
+    "category": "brands-pop-culture",
+    "subcategory": "pop-culture",
+    "answer": "Pokemon",
+    "aliases": ["Pokémon", "Pocket Monsters"],
+    "clues": [
+      "Created by Satoshi Tajiri in 1996, inspired by his childhood hobby of insect collecting.",
+      "I began as two Game Boy titles—Red and Green—in Japan.",
+      "My franchise spans trading cards, animated series, and mobile augmented-reality games.",
+      "I am a global pop-culture phenomenon featuring Pikachu and the motto 'Gotta Catch 'Em All!'."
+    ],
+    "difficulty": "easy",
+    "fact": "Pokémon is the highest-grossing media franchise of all time across games, merchandising, and licensing.",
+    "tags": ["gaming", "anime", "pop-culture"],
+    "sources": ["https://en.wikipedia.org/wiki/Pok%C3%A9mon"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-007",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "Netflix",
+    "aliases": ["Netflix Inc"],
+    "clues": [
+      "Founded in 1997 in Scotts Valley, California by Reed Hastings and Marc Randolph.",
+      "I began as a DVD-by-mail rental service before launching streaming in 2007.",
+      "My iconic two-note 'ta-dum' sound plays before my original shows and films.",
+      "I am the red-N streaming giant behind Stranger Things and Squid Game."
+    ],
+    "difficulty": "easy",
+    "fact": "Netflix's first major original series, House of Cards, premiered all 13 episodes at once in 2013, popularizing binge-watching.",
+    "tags": ["streaming", "entertainment", "brand"],
+    "sources": ["https://en.wikipedia.org/wiki/Netflix"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-008",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "Ferrari",
+    "aliases": ["Scuderia Ferrari", "Ferrari S.p.A."],
+    "clues": [
+      "Founded in 1939 as Auto Avio Costruzioni in Modena before moving to Maranello.",
+      "My prancing horse emblem was originally painted on the fuselage of Italian WWI ace Francesco Baracca's plane.",
+      "I am the only constructor to have competed in every Formula One World Championship season since 1950.",
+      "I am the iconic Italian luxury sports car maker famous for Rosso Corsa red."
+    ],
+    "difficulty": "medium",
+    "fact": "Enzo Ferrari initially founded his road-car division mainly to fund his Scuderia Ferrari racing team.",
+    "tags": ["automotive", "f1", "brand"],
+    "sources": ["https://en.wikipedia.org/wiki/Ferrari"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-009",
+    "category": "brands-pop-culture",
+    "subcategory": "pop-culture",
+    "answer": "Minecraft",
+    "aliases": ["Minecraft Game"],
+    "clues": [
+      "Created by Markus 'Notch' Persson in 2009 using Java before being developed by Mojang Studios.",
+      "I was acquired by Microsoft in 2014 for $2.5 billion.",
+      "Players gather resources, build with 3D blocks, and survive Creepers and the Ender Dragon.",
+      "I am the best-selling video game of all time, famous for my blocky pixelated world."
+    ],
+    "difficulty": "easy",
+    "fact": "Minecraft has sold over 300 million copies across platforms, making it the best-selling video game in history.",
+    "tags": ["gaming", "sandbox", "pop-culture"],
+    "sources": ["https://en.wikipedia.org/wiki/Minecraft"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-010",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "IKEA",
+    "aliases": ["Ikea"],
+    "clues": [
+      "Founded in 1943 in Sweden by 17-year-old Ingvar Kamprad.",
+      "My name is an acronym combining my founder's initials with his family farm and village.",
+      "My stores are famous for showroom mazes, Allen keys, and Swedish meatballs.",
+      "I am the blue-and-yellow global retailer known for flat-pack furniture."
+    ],
+    "difficulty": "easy",
+    "fact": "IKEA names its products using structured Swedish words—for instance, bookcases after professions and beds after Norwegian places.",
+    "tags": ["retail", "sweden", "brand"],
+    "sources": ["https://en.wikipedia.org/wiki/IKEA"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "brands-011",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "Rolex",
+    "aliases": ["Rolex SA"],
+    "clues": [
+      "Founded in London in 1905 by Hans Wilsdorf and Alfred Davis before moving to Geneva in 1919.",
+      "In 1926, I introduced the Oyster, the world's first waterproof wristwatch case.",
+      "My watches are instantly recognized by a five-pointed crown logo.",
+      "I am the Swiss luxury watchmaker behind the Submariner and Daytona."
+    ],
+    "difficulty": "hard",
+    "fact": "Rolex SA is owned by the Hans Wilsdorf Foundation, a private charitable trust based in Geneva.",
+    "tags": ["luxury", "switzerland", "brand"],
+    "sources": ["https://en.wikipedia.org/wiki/Rolex"],
+    "verificationStatus": "verified",
+    "publicationStatus": "published",
+    "version": 1
+  },
+  {
+    "id": "cricket-012-draft",
+    "category": "cricket",
+    "subcategory": "players",
+    "answer": "Ravichandran Ashwin",
+    "aliases": ["Ashwin", "R Ashwin"],
+    "clues": [
+      "I began my cricket journey as an opening batter in Chennai club cricket before switching to off-spin.",
+      "I popularized the carrom ball in international T20 and Test cricket.",
+      "I won the ICC Cricketer of the Year award in 2016.",
+      "I am one of India's highest Test wicket-takers, famous for tactical bowling."
+    ],
+    "difficulty": "medium",
+    "fact": "Draft fact pending final editorial source check before public rotation.",
+    "tags": ["cricket", "india", "spin"],
+    "sources": [],
+    "verificationStatus": "pending",
+    "publicationStatus": "draft",
+    "version": 1
+  },
+  {
+    "id": "brands-012-draft",
+    "category": "brands-pop-culture",
+    "subcategory": "brands",
+    "answer": "Zomato",
+    "aliases": ["Zomato India"],
+    "clues": [
+      "Launched in 2008 as Foodiebay by Deepinder Goyal and Pankaj Chaddah.",
+      "I started by scanning and uploading restaurant menus online in Delhi NCR.",
+      "I acquired Blinkit to expand into quick commerce.",
+      "I am a red-themed Indian food delivery and restaurant discovery platform."
+    ],
+    "difficulty": "medium",
+    "fact": "Draft fact pending final editorial source check before public rotation.",
+    "tags": ["brand", "india", "foodtech"],
+    "sources": [],
+    "verificationStatus": "pending",
+    "publicationStatus": "draft",
+    "version": 1
+  }
+]
