@@ -75,13 +75,13 @@ npm run build
 
 ## Deployment (Vercel Static Hosting)
 
-1. Push the `clue-heist` directory to a GitHub repository.
-2. Import the repository in Vercel with:
-   - **Framework Preset:** Vite
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist`
-   - **Install Command:** `npm ci`
-3. SPA routing is pre-configured via `vercel.json`.
+- **Automatic Production Deploys:** Connected to `romilnamdeo/clue_heist` (`main` production branch). Every push to `main` automatically builds and deploys to https://clue-heist.vercel.app.
+- **Configuration ([vercel.json](vercel.json)):**
+  - **Framework Preset:** Vite
+  - **Build Command:** `npm run build`
+  - **Output Directory:** `dist`
+  - **Install Command:** `npm ci`
+  - **SPA Routing:** Rewrites all routes to `/index.html`
 
 ---
 
