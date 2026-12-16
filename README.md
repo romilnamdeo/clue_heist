@@ -4,7 +4,10 @@
 
 A mobile-first, zero-backend risk-versus-reward trivia game built by **Romil Namdeo** as a Game Design portfolio demonstration.
 
-> **Disclaimer:** CLUE HEIST is an independent portfolio project created for a Game Design Internship demonstration and is not an official dubdub product.
+- **Live Game:** https://clue-heist.vercel.app
+- **Target GitHub Repository:** `https://github.com/romilnamdeo/clue-heist` *(pending push — see Deployment section)*
+
+> **Disclaimer:** CLUE HEIST is an independent AI-assisted portfolio project created for a Game Design Internship demonstration and is not an official dubdub product.
 
 ---
 
@@ -54,13 +57,19 @@ npm install
 npm run dev
 ```
 
-### Verification Commands
+### Verification Commands & Results
 
 ```bash
+npx tsc --noEmit
 npm run lint
 npm run test
 npm run build
 ```
+
+- **TypeScript (`tsc --noEmit`):** 0 errors
+- **ESLint (`npm run lint`):** 0 errors (1 fast-refresh warning on `useGame` hook export)
+- **Vitest (`npm run test`):** 4 test files, **14/14 tests passing** (`engine.test.ts`, `content.test.ts`, `persistence.test.ts`, `app.test.tsx`)
+- **Production Build (`npm run build`):** Succeeded (`dist/` generated)
 
 ---
 
