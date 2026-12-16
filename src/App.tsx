@@ -1,7 +1,8 @@
 import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { X } from 'lucide-react';
 import type { AppRoute } from './types/game';
-import { GameProvider, useGame } from './features/game/GameContext';
+import { GameProvider } from './features/game/GameContext';
+import { useGame } from './features/game/useGame';
 import { BottomNav, DesktopHeader } from './components/BottomNav';
 import { Logo } from './components/Logo';
 import { HomePage } from './pages/HomePage';

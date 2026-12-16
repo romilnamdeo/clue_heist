@@ -1,4 +1,4 @@
-import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import type {
   CategorySelection,
   DailyCompletionRecord,
@@ -10,6 +10,7 @@ import type {
   Puzzle,
   UnlockedAchievement,
 } from '../../types/game';
+import { GameContext, type ToastMessage } from './useGame';
 import { getPuzzleById } from '../../data/puzzles';
 import {
   clearAllClueHeistStorage,
@@ -30,51 +31,11 @@ import { evaluateNewAchievements } from '../achievements/achievementsEngine';
 import { recordAnalyticsEvent } from '../analytics/analyticsEngine';
 import { useSound } from '../../hooks/useSound';
 
-interface ToastMessage {
-  id: string;
-  title: string;
-  subtitle?: string;
-  variant?: 'gold' | 'success' | 'info' | 'error';
-}
-
-interface GameContextValue {
-  preferences: PlayerPreferences;
-  updatePreferences: (patch: Partial<PlayerPreferences>) => void;
-  activeSession: GameSession | null;
-  lastCompletedSession: GameSession | null;
-  dailyHistory: Record<string, DailyCompletionRecord>;
-  stats: PlayerStats;
-  unlockedAchievements: UnlockedAchievement[];
-  todayDateKey: string;
-  hasCompletedTodayDaily: boolean;
-  previewPuzzle: Puzzle | null;
-  startPreviewPuzzle: (puzzle: Puzzle) => void;
-  clearPreviewPuzzle: () => void;
-  startGame: (options: {
-    mode: GameMode;
-    category?: CategorySelection;
-    difficulty?: DifficultyFilter;
-    isReplay?: boolean;
-  }) => { started: boolean; reason?: string };
-  unlockClue: () => void;
-  submitAnswer: (rawAnswer: string) => void;
-  skipCurrentRound: () => void;
-  handleRoundTimeout: () => void;
-  advanceToNextRound: () => { sessionCompleted: boolean };
-  abandonSession: () => void;
-  resetAllProgress: () => void;
-  toast: ToastMessage | null;
-  showToast: (title: string, subtitle?: string, variant?: ToastMessage['variant']) => void;
-  dismissToast: () => void;
-}
-
 const DEFAULT_PREFERENCES: PlayerPreferences = {
   soundEnabled: true,
   reducedMotion: false,
   hasSeenQuickTip: false,
 };
-
-const GameContext = createContext<GameContextValue | null>(null);
 
 export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [preferences, setPreferences] = useState<PlayerPreferences>(() =>
@@ -628,11 +589,3 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     </GameContext.Provider>
   );
 };
-
-export function useGame(): GameContextValue {
-  const ctx = useContext(GameContext);
-  if (!ctx) {
-    throw new Error('useGame must be used within a GameProvider');
-  }
-  return ctx;
-}

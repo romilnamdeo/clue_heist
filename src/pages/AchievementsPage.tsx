@@ -1,6 +1,6 @@
 import React from 'react';
 import { Lock, CheckCircle2 } from 'lucide-react';
-import { useGame } from '../features/game/GameContext';
+import { useGame } from '../features/game/useGame';
 import {
   ACHIEVEMENTS,
   getAchievementProgress,

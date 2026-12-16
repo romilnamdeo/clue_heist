@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Volume2, VolumeX, Sparkles, Shield, Trash2, Info } from 'lucide-react';
 import type { AppRoute } from '../types/game';
-import { useGame } from '../features/game/GameContext';
+import { useGame } from '../features/game/useGame';
 import { Button, Card, Dialog } from '../components/ui/Primitives';
 
 interface SettingsPageProps {

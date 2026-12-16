@@ -15,7 +15,7 @@ import {
   Lightbulb,
 } from 'lucide-react';
 import type { AppRoute } from '../types/game';
-import { useGame } from '../features/game/GameContext';
+import { useGame } from '../features/game/useGame';
 import { getPuzzleById } from '../data/puzzles';
 import { getCategoryMeta } from '../data/categories';
 import {

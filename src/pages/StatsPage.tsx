@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { BarChart3, Download, MessageSquarePlus, Send } from 'lucide-react';
 import type { AppRoute } from '../types/game';
-import { useGame } from '../features/game/GameContext';
+import { useGame } from '../features/game/useGame';
 import { CATEGORIES } from '../data/categories';
 import {
   computeAnalyticsSummary,

@@ -13,7 +13,7 @@ import {
   RotateCcw,
 } from 'lucide-react';
 import type { AppRoute } from '../types/game';
-import { useGame } from '../features/game/GameContext';
+import { useGame } from '../features/game/useGame';
 import { PUBLIC_PUZZLES } from '../data/puzzles';
 import { DAILY_TIMEZONE_LABEL } from '../features/daily/dailyUtils';
 import { Logo } from '../components/Logo';

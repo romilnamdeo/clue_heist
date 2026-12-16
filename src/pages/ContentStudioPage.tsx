@@ -19,7 +19,7 @@ import type {
   VerificationStatus,
 } from '../types/game';
 import { ALL_PUZZLES } from '../data/puzzles';
-import { useGame } from '../features/game/GameContext';
+import { useGame } from '../features/game/useGame';
 import {
   EDITORIAL_TEMPLATES,
   createDraftFromTemplate,

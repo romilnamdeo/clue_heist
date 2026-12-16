@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import type { AppRoute, CategorySelection, DifficultyFilter } from '../types/game';
 import { CATEGORIES } from '../data/categories';
 import { getPublicPuzzlesByFilter } from '../data/puzzles';
-import { useGame } from '../features/game/GameContext';
+import { useGame } from '../features/game/useGame';
 import { CategoryCard } from '../components/CategoryCard';
 import { cn } from '../lib/cn';
 

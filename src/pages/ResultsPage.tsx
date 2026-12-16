@@ -11,7 +11,7 @@ import {
   Award,
 } from 'lucide-react';
 import type { AppRoute } from '../types/game';
-import { useGame } from '../features/game/GameContext';
+import { useGame } from '../features/game/useGame';
 import { getPuzzleById } from '../data/puzzles';
 import { ACHIEVEMENTS } from '../features/achievements/achievementsEngine';
 import {
